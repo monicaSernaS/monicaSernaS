@@ -2,19 +2,19 @@
 
 <a href="https://monicasernas.github.io/portfolio-interactive/"><img src="./journey-header.svg" width="100%" alt="Mónica Serna — Software, Automation, Systems"/></a>
 
-[**✦ Explora mi portfolio interactivo 3D ↗**](https://monicasernas.github.io/portfolio-interactive/)
+[**✦ Descubre mi portfolio ↗**](https://monicasernas.github.io/portfolio-interactive/)
 
 [LinkedIn](https://www.linkedin.com/in/monicasernasantander/) · [Contacto](mailto:monicut3@gmail.com)
 
 </div>
 
-### ✿ Un poco sobre mí
+### 01 / Sobre mí
 
 Soy desarrolladora de aplicaciones web. Mi camino hacia la tecnología nació de una reinvención profesional y de las ganas de entender cómo funcionan las cosas.
 
 Me gusta crear soluciones que simplifiquen el trabajo diario, conectar sistemas y explorar nuevas formas de automatizar procesos.
 
-### ✦ Proyectos
+### 02 / Proyectos seleccionados
 
 **Mauri Repuestos** — Gestión empresarial, inventario y documentación.  
 **Taxi 40** — Movilidad.  
@@ -24,7 +24,7 @@ Me gusta crear soluciones que simplifiquen el trabajo diario, conectar sistemas 
 
 Los proyectos empresariales son privados.
 
-### ✿ Mi caja de herramientas
+### 03 / Mi caja de herramientas
 
 **Frontend** · JavaScript · TypeScript · React · HTML · CSS  
 **Backend** · Node.js · Java · Python · FastAPI  
