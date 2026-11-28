@@ -1,55 +1,29 @@
-##  ¡Hi there, I´m Mónica! 👋
+<div align="center">
+  <img src="assets/banner.svg" alt="Mónica Serna Santander — Software Developer" width="100%" />
 
-### Comenzando en el Desarrollo Web Full Stack 🌟
+  [LinkedIn](https://www.linkedin.com/in/monicasernasantander/) · [Correo](mailto:monicut3@gmail.com)
+</div>
 
-🌟 La vida a menudo nos lleva por caminos inesperados que pueden transformarnos por completo. En mi caso, esos giros me llevaron a reinventarme.
+## Sobre mí
 
-🎢 Haciendo frente a este desafío, descubrí la programación 💻 y me animé a explorar el mundo del desarrollo web, sigo aprendiendo a crear aplicaciones que sean útiles, funcionales y visualmente atractivas.
+Soy desarrolladora de software, titulada en Desarrollo de Aplicaciones Web. Llegué a la tecnología después de reinventarme profesionalmente y descubrí que disfruto entendiendo cómo funcionan las cosas y buscando formas de mejorarlas.
 
-✨ Estoy comprometida con el mundo tecnológico para convertirme en una profesional competente y adaptarme a un entorno lleno de posibilidades. 🚀
+Me interesa especialmente desarrollar aplicaciones que simplifiquen el trabajo diario, conectar sistemas y automatizar procesos. Actualmente sigo ampliando mi formación en sistemas, inteligencia artificial y ciberseguridad.
 
-### Aprendiendo Nuevas Tecnologías 🚀
+## Proyectos seleccionados
 
-Siempre estoy en busca de nuevos conocimientos y habilidades. Aquí te cuento un poco sobre en qué estoy enfocada ahora:
+<img src="assets/projects.svg" alt="Mauri Repuestos: gestión empresarial; Taxi 40: movilidad; El Kiosko: desarrollo web; Gestión comercial: API REST; IT Support Agent: aprendizaje de IA local" width="100%" />
 
-- ![HTML](https://img.shields.io/badge/HTML-%23E34F26?style=for-the-badge&logo=html5&logoColor=white&logoSize=auto) : Dominando el lenguaje de marcado para estructurar y presentar contenido en la web.
-- ![CSS3](https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=CSS3&logoColor=white&logoSize=auto) : Aprendiendo a diseñar y estilizar sitios web para que sean atractivos y responsivos.
-- ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-%23F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=%23F7DF1E&logoSize=auto&color=black) : Utilizando este lenguaje para añadir interactividad y dinamismo a las páginas web.
-- ![Java](https://img.shields.io/badge/java-red?style=for-the-badge&logo=java&logoColor=%23F7DF1E&logoSize=auto) : Sumergiéndome en este poderoso lenguaje para entender sus profundidades.
-- ![PostgreSQL](https://img.shields.io/badge/postSQL-%234169E1?style=for-the-badge&logo=postgreSql&logoColor=%234169E1&logoSize=auto&labelColor=white&color=%234169E1) ![MySQL](https://img.shields.io/badge/mySql-%234479A1?style=for-the-badge&logo=mySQL&logoColor=%234479A1&logoSize=auto&labelColor=white&color=%234479A1) : Aprendiendo a manejar bases de datos como un profesional para que mis aplicaciones manejen la información de manera eficiente.
-  
-- 🌱 Estoy interesada en aprender más sobre **Spring Boot**, **Laravel** y **Angular** para ampliar mis habilidades y conocimientos en desarrollo full stack.
+Los proyectos empresariales se mantienen en repositorios privados. El sistema de gestión comercial es un proyecto colaborativo y el agente de soporte IT es un proyecto de aprendizaje.
 
-### Un Poco Más Sobre Mí 🤔
+## Tecnologías
 
-- 🔭 Actualmente estoy trabajando en mejorar mis habilidades en **React** y **Node.js** para desarrollar aplicaciones full stack completas.
-- 🌱 Estoy aprendiendo **TypeScript** para escribir código más robusto y mantener proyectos a largo plazo.
-- 👯 Estoy buscando colaborar en proyectos open-source para mejorar mis habilidades y contribuir a la comunidad.
-- 🤔 Busco ayuda en **mejores prácticas de arquitectura de software** y **optimización de rendimiento**.
-- 💬 Pregúntame sobre mi viaje en la programación, sobre Paraguay o viajes.
-- 📫 ¿Cómo contactarme? [monicut3@gmail.com](mailto:monicut3@gmail.com)
-- 😄 Pronombres: Ella
-- ⚡ Dato curioso: Me encanta aprender idiomas.
+<img src="assets/technologies.svg" alt="JavaScript, TypeScript, React, HTML, CSS, Node.js, Java, Python, FastAPI, PostgreSQL, MySQL, Supabase, Git y GitHub" width="100%" />
 
-### ¡Conectemos! 🤝
+## Conectemos
 
-Estoy emocionada por todo lo que el futuro tiene preparado en este campo tan dinámico. Siempre estoy abierta a conectar con personas nuevas, compartir conocimientos y colaborar en proyectos. ¡No dudes en contactarme! 🌟
+Estoy abierta a oportunidades profesionales en desarrollo de software, automatización, sistemas y soporte IT.
 
-- **Correo**📧: [monicut3@gmail.com](mailto:monicut3@gmail.com)
-- **LinkedIn**🔗: [Mónica Serna Santander](https://www.linkedin.com/in/monicasernasantander)
-
-
-<!--
-**monicaSernaS/monicaSernaS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+<img src="assets/footer.svg" alt="No siempre tengo todas las respuestas, pero siempre encuentro la manera de seguir avanzando." width="100%" />
+</div>
