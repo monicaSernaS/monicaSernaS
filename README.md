@@ -1,29 +1,44 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Mónica Serna Santander — Software Developer" width="100%" />
 
-  [LinkedIn](https://www.linkedin.com/in/monicasernasantander/) · [Correo](mailto:monicut3@gmail.com)
+<a href="https://monicasernas.github.io/portfolio-interactive/"><img src="./journey-header.svg" width="100%" alt="Mónica Serna — Software, Automation, Systems"/></a>
+
+[**✦ Explora mi portfolio interactivo 3D ↗**](https://monicasernas.github.io/portfolio-interactive/)
+
+[LinkedIn](https://www.linkedin.com/in/monicasernasantander/) · [Contacto](mailto:monicut3@gmail.com)
+
 </div>
 
-## Sobre mí
+### ✿ Un poco sobre mí
 
-Soy desarrolladora de software, titulada en Desarrollo de Aplicaciones Web. Llegué a la tecnología después de reinventarme profesionalmente y descubrí que disfruto entendiendo cómo funcionan las cosas y buscando formas de mejorarlas.
+Soy desarrolladora de aplicaciones web. Mi camino hacia la tecnología nació de una reinvención profesional y de las ganas de entender cómo funcionan las cosas.
 
-Me interesa especialmente desarrollar aplicaciones que simplifiquen el trabajo diario, conectar sistemas y automatizar procesos. Actualmente sigo ampliando mi formación en sistemas, inteligencia artificial y ciberseguridad.
+Me gusta crear soluciones que simplifiquen el trabajo diario, conectar sistemas y explorar nuevas formas de automatizar procesos.
 
-## Proyectos seleccionados
+### ✦ Proyectos
 
-<img src="assets/projects.svg" alt="Mauri Repuestos: gestión empresarial; Taxi 40: movilidad; El Kiosko: desarrollo web; Gestión comercial: API REST; IT Support Agent: aprendizaje de IA local" width="100%" />
+**Mauri Repuestos** — Gestión empresarial, inventario y documentación.  
+**Taxi 40** — Movilidad.  
+**El Kiosko** — Aplicaciones de gestión.  
+**Gestión comercial** — Proyecto colaborativo con Python, FastAPI y PostgreSQL.  
+**IT Support Agent** — Exploración de IA local y automatización.
 
-Los proyectos empresariales se mantienen en repositorios privados. El sistema de gestión comercial es un proyecto colaborativo y el agente de soporte IT es un proyecto de aprendizaje.
+Los proyectos empresariales son privados.
 
-## Tecnologías
+### ✿ Mi caja de herramientas
 
-<img src="assets/technologies.svg" alt="JavaScript, TypeScript, React, HTML, CSS, Node.js, Java, Python, FastAPI, PostgreSQL, MySQL, Supabase, Git y GitHub" width="100%" />
+**Frontend** · JavaScript · TypeScript · React · HTML · CSS  
+**Backend** · Node.js · Java · Python · FastAPI  
+**Datos** · PostgreSQL · MySQL · Supabase  
+**Desarrollo** · Git · GitHub
 
-## Conectemos
+Actualmente sigo aprendiendo sobre sistemas, inteligencia artificial y ciberseguridad.
 
-Estoy abierta a oportunidades profesionales en desarrollo de software, automatización, sistemas y soporte IT.
+---
 
 <div align="center">
-<img src="assets/footer.svg" alt="No siempre tengo todas las respuestas, pero siempre encuentro la manera de seguir avanzando." width="100%" />
+
+*No siempre tengo todas las respuestas, pero siempre encuentro la manera de seguir avanzando.*
+
+✦
+
 </div>
