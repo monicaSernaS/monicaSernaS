@@ -8,9 +8,7 @@
 
 ## 01 / Mi historia
 
-Mi camino hacia la tecnología no empezó escribiendo código. Vengo de otros sectores, entre ellos la recepción hotelera y la atención al cliente, donde aprendí a escuchar, organizar tareas y resolver problemas cotidianos.
-
-Decidí dar un giro profesional y formarme en Desarrollo de Aplicaciones Web. Hoy reúno esas dos etapas para crear soluciones útiles para personas y negocios. Me interesan el desarrollo, los sistemas y la automatización.
+Mi experiencia en distintos sectores me ayuda a entender qué necesitan las personas y las empresas en su día a día. Cuando desarrollo una aplicación, me gusta conocer primero cómo funciona el negocio, qué dificultades tiene y qué se puede mejorar. Me interesan el desarrollo, los sistemas y la automatización.
 
 ## 02 / Mis proyectos
 
@@ -54,9 +52,9 @@ Git · GitHub · VS Code · IntelliJ IDEA · npm · Docker · Jest · Axios · S
 
 ## 05 / Trayectoria
 
-- Antes de la tecnología: recepción hotelera, atención al cliente y organización.
-- 2025: finalización de DAW y experiencia en Bornan.
-- 2026: experiencia en Qalma y desarrollo de proyectos propios y colaborativos.
+- Administración contable: gestión documental y organización de información.
+- Hotelería, restauración y atención al cliente: comprensión de necesidades y procesos cotidianos.
+- Experiencia en desarrollo de aplicaciones y documentación de seguridad de la información.
 
 ---
 
